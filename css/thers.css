@@ -1,0 +1,267 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none
+    ;
+}
+img{
+    width: 100%;
+    vertical-align: bottom;
+}
+.hamburger{
+    width: 40px;
+    height: 40px;
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    position: fixed;
+    top: 5px;
+    right: 10px;
+    z-index: 99999;
+}
+.hamburger span{
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #f50101;
+    border-radius:8px ;
+    transition: 1s;
+}
+.hamburger.active span:nth-child(1){
+    translate: 0 8px;
+    rotate: 45deg;
+    background-color: red;
+    
+}
+
+.hamburger.active span:nth-child(2){
+    translate: 0 -7px;
+    rotate: -45deg;
+}
+.pc-nav{
+    display: none;
+}
+.sp-nav{
+    background-color: aqua;
+    background-image: url(../img/首飾り.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: 0 130px;
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* translate: 100% 0; */
+    opacity: 0;
+    transition: 1s;
+    pointer-events: none;
+    z-index: 9;
+    
+}
+.sp-nav ul{
+    flex-direction: column;
+}
+.sp-nav.active{
+    opacity: 1;
+    z-index: 999;
+    pointer-events: all;
+}
+.pc-nav{
+    /* translate: 0 0; */
+    opacity: 1;
+    pointer-events: all;
+}
+.about {
+    position: relative;
+}
+
+.about img {
+    width: 100%;
+    display: block;
+}
+
+.about-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    width: 80%;
+}
+
+.about-text h2 {
+    font-size: 36px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+@media(min-width:767px){
+    .pc-nav{
+        display: block;
+    }
+    .hamburger{
+        display: none;
+    }
+    .about-text{
+        width: 50%;
+        margin-left: auto;
+    }
+
+}
+h1 img{
+    width: 200px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    width: 150px;
+    
+}
+
+.btn:hover{
+  display: block;
+  opacity: 0.5;
+  transform: 0.8;  
+}
+
+.footer{
+    /* background-image: url(../img/footerbg.png);
+    background-repeat: no-repeat;
+    background-size: contain; */
+    position: relative;
+    
+}
+.footer-btn{
+    display: block;
+    z-index: 9;
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: px;
+
+
+}
+.footer-btn:hover{
+    opacity: 0.8;
+    transition: 0.8s;
+   
+}
+.cafe {
+    width: 50%;
+    height: auto;
+}
+.kurithmasu{
+    width: 70%;
+    height: auto;
+}
+
+
+.pop-site{
+    background-color: rgb(29, 26, 26);
+    color: white;
+    padding: 30px;
+}
+.pop-site ul li{
+    list-style: circle;
+    margin-left: 40px;
+}
+
+
+footer {
+    position: relative;
+    width: 100%;
+}
+
+.aikon {
+    width: 100%;
+    display: block;
+}
+
+.insta {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+}
+
+.insta img {
+    width: 100%;
+    height: auto;
+}
+.footer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+.copyright {
+    font-size: px;
+    color: #090909;
+    margin-top: 5px;
+    text-align: center;
+    
+}
+/* カラフルなハート */
+.hearts {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 100;
+}
+
+.heart {
+    position: absolute;
+    top: -50px;
+    animation: heart-fall linear forwards;
+    opacity: 0.7;
+}
+
+@keyframes heart-fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: translateY(50vh) translateX(50px) rotate(180deg);
+    }
+
+    100% {
+        transform: translateY(110vh) translateX(-50px) rotate(360deg);
+        opacity: 0;
+    }
+}
+.heart {
+    position: absolute;
+    top: -50px;
+    animation: heart-fall linear forwards;
+    opacity: 1;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.7);
+}
