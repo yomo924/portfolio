@@ -192,6 +192,24 @@ nav ul{
    list-style: circle;
     margin-left: 40px; 
 }
+.pop-site{
+    background-color: rgb(29, 26, 26);
+    color: white;
+    padding: 20px;
+}
+.pop-site ul li{
+    list-style: circle;
+    margin-left: 40px;
+}
+.travel-site{
+    background-color: rgb(29, 26, 26);
+    color: white;
+    padding: 20px;
+}
+.travel-site ul li{
+    list-style: circle;
+    margin-left: 40px;
+}
 footer {
     position: relative;
     width: 100%;
@@ -221,6 +239,15 @@ footer {
     transform: translate(-50%, -50%);
     text-align: center;
 }
+footer {
+    position: relative;
+}
+
+
+
+
+
+
 .copyright {
     font-size: px;
     color: #090909;
@@ -272,3 +299,99 @@ footer {
     opacity: 1;
     text-shadow: 0 0 5px rgba(255, 255, 255, 0.7);
 }
+
+
+    .cafe,
+    .cafe2,
+    .cafe3,
+    .kurithmasu {
+        width: 100%;
+        height: 200px;
+        object-fit: contain;
+    }
+
+    main p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* メイン全体 */
+    main {
+        max-width: 1200px;
+        margin: 80px auto;
+        padding: 0 50px;
+    }
+
+    /* WEBサイト・グラフィック */
+    .web-site,
+    .gra {
+        text-align: center;
+        margin-bottom: 150px;
+    }
+    .pop-site{
+        text-align: center;
+        margin-bottom: 150px;
+
+    }
+    .travel-site{
+     text-align: center;
+        margin-bottom: 150px;  
+    }
+
+    /* 見出し */
+    main h2 {
+        font-size: 38px;
+        letter-spacing: 5px;
+        margin-bottom: 60px;
+    }
+
+    main h3 {
+        font-size: 25px;
+        margin-top: 60px;
+        margin-bottom: 20px;
+    }
+
+    /* 作品画像 */
+    .web-site img,
+    .gra img {
+        height: auto;
+        display: block;
+        margin: 30px auto;
+        max-width: 100%;
+    }
+    .pop-site img{
+        height: auto;
+        display: block;
+        margin: 30px auto;
+        max-width: 100%;
+
+    }
+     .travel-site{
+        height: auto;
+        display: block;
+        margin: 30px auto;
+        max-width: 100%;
+     }
+
+
+    .cafe,
+    .kurithmasu {
+        width: 65%;
+    }
+    .cafe2{
+        width: 65%;
+    }
+    .travel-site{
+       
+    }
+
+    .web-site img:not(.cafe),
+    .kokubann {
+        width: 55%;
+    }
+
+    /* 説明文 */
+    main p {
+        font-size:
+    }
